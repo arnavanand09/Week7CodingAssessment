@@ -1,0 +1,189 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\.Net FullStack\\CodingAssessment\\Week7CodingAssessment\\Que3\\StudentWebApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{425BFE96-98C7-4B7A-B0E6-A35078F06178}|StudentWebApi\\StudentWebApi.csproj|d:\\.net fullstack\\codingassessment\\week7codingassessment\\que3\\studentwebapi\\studentwebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{425BFE96-98C7-4B7A-B0E6-A35078F06178}|StudentWebApi\\StudentWebApi.csproj|solutionrelative:studentwebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{425BFE96-98C7-4B7A-B0E6-A35078F06178}|StudentWebApi\\StudentWebApi.csproj|d:\\.net fullstack\\codingassessment\\week7codingassessment\\que3\\studentwebapi\\studentwebapi\\models\\studentdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{425BFE96-98C7-4B7A-B0E6-A35078F06178}|StudentWebApi\\StudentWebApi.csproj|solutionrelative:studentwebapi\\models\\studentdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{425BFE96-98C7-4B7A-B0E6-A35078F06178}|StudentWebApi\\StudentWebApi.csproj|d:\\.net fullstack\\codingassessment\\week7codingassessment\\que3\\studentwebapi\\studentwebapi\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{425BFE96-98C7-4B7A-B0E6-A35078F06178}|StudentWebApi\\StudentWebApi.csproj|solutionrelative:studentwebapi\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{425BFE96-98C7-4B7A-B0E6-A35078F06178}|StudentWebApi\\StudentWebApi.csproj|d:\\.net fullstack\\codingassessment\\week7codingassessment\\que3\\studentwebapi\\studentwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{425BFE96-98C7-4B7A-B0E6-A35078F06178}|StudentWebApi\\StudentWebApi.csproj|solutionrelative:studentwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{425BFE96-98C7-4B7A-B0E6-A35078F06178}|StudentWebApi\\StudentWebApi.csproj|d:\\.net fullstack\\codingassessment\\week7codingassessment\\que3\\studentwebapi\\studentwebapi\\studentwebapi.csproj.backup.tmp||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{425BFE96-98C7-4B7A-B0E6-A35078F06178}|StudentWebApi\\StudentWebApi.csproj|solutionrelative:studentwebapi\\studentwebapi.csproj.backup.tmp||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{425BFE96-98C7-4B7A-B0E6-A35078F06178}|StudentWebApi\\StudentWebApi.csproj|d:\\.net fullstack\\codingassessment\\week7codingassessment\\que3\\studentwebapi\\studentwebapi\\studentwebapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{425BFE96-98C7-4B7A-B0E6-A35078F06178}|StudentWebApi\\StudentWebApi.csproj|solutionrelative:studentwebapi\\studentwebapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{425BFE96-98C7-4B7A-B0E6-A35078F06178}|StudentWebApi\\StudentWebApi.csproj|d:\\.net fullstack\\codingassessment\\week7codingassessment\\que3\\studentwebapi\\studentwebapi\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{425BFE96-98C7-4B7A-B0E6-A35078F06178}|StudentWebApi\\StudentWebApi.csproj|solutionrelative:studentwebapi\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{425BFE96-98C7-4B7A-B0E6-A35078F06178}|StudentWebApi\\StudentWebApi.csproj|d:\\.net fullstack\\codingassessment\\week7codingassessment\\que3\\studentwebapi\\studentwebapi\\docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{425BFE96-98C7-4B7A-B0E6-A35078F06178}|StudentWebApi\\StudentWebApi.csproj|solutionrelative:studentwebapi\\docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{425BFE96-98C7-4B7A-B0E6-A35078F06178}|StudentWebApi\\StudentWebApi.csproj|d:\\.net fullstack\\codingassessment\\week7codingassessment\\que3\\studentwebapi\\studentwebapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{425BFE96-98C7-4B7A-B0E6-A35078F06178}|StudentWebApi\\StudentWebApi.csproj|solutionrelative:studentwebapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{425BFE96-98C7-4B7A-B0E6-A35078F06178}|StudentWebApi\\StudentWebApi.csproj|d:\\.net fullstack\\codingassessment\\week7codingassessment\\que3\\studentwebapi\\studentwebapi\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{425BFE96-98C7-4B7A-B0E6-A35078F06178}|StudentWebApi\\StudentWebApi.csproj|solutionrelative:studentwebapi\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StudentWebApi.csproj.Backup.tmp",
+              "DocumentMoniker": "D:\\.Net FullStack\\CodingAssessment\\Week7CodingAssessment\\Que3\\StudentWebApi\\StudentWebApi\\StudentWebApi.csproj.Backup.tmp",
+              "RelativeDocumentMoniker": "StudentWebApi\\StudentWebApi.csproj.Backup.tmp",
+              "ToolTip": "D:\\.Net FullStack\\CodingAssessment\\Week7CodingAssessment\\Que3\\StudentWebApi\\StudentWebApi\\StudentWebApi.csproj.Backup.tmp",
+              "RelativeToolTip": "StudentWebApi\\StudentWebApi.csproj.Backup.tmp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-01T12:04:34.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\.Net FullStack\\CodingAssessment\\Week7CodingAssessment\\Que3\\StudentWebApi\\StudentWebApi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "StudentWebApi\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\.Net FullStack\\CodingAssessment\\Week7CodingAssessment\\Que3\\StudentWebApi\\StudentWebApi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "StudentWebApi\\Properties\\launchSettings.json",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-01T11:33:22.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "D:\\.Net FullStack\\CodingAssessment\\Week7CodingAssessment\\Que3\\StudentWebApi\\StudentWebApi\\docker-compose.yml",
+              "RelativeDocumentMoniker": "StudentWebApi\\docker-compose.yml",
+              "ToolTip": "D:\\.Net FullStack\\CodingAssessment\\Week7CodingAssessment\\Que3\\StudentWebApi\\StudentWebApi\\docker-compose.yml",
+              "RelativeToolTip": "StudentWebApi\\docker-compose.yml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAowBwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2025-09-01T11:27:50.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "D:\\.Net FullStack\\CodingAssessment\\Week7CodingAssessment\\Que3\\StudentWebApi\\StudentWebApi\\Dockerfile",
+              "RelativeDocumentMoniker": "StudentWebApi\\Dockerfile",
+              "ToolTip": "D:\\.Net FullStack\\CodingAssessment\\Week7CodingAssessment\\Que3\\StudentWebApi\\StudentWebApi\\Dockerfile",
+              "RelativeToolTip": "StudentWebApi\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-01T11:26:40.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StudentWebApi.csproj",
+              "DocumentMoniker": "D:\\.Net FullStack\\CodingAssessment\\Week7CodingAssessment\\Que3\\StudentWebApi\\StudentWebApi\\StudentWebApi.csproj",
+              "RelativeDocumentMoniker": "StudentWebApi\\StudentWebApi.csproj",
+              "ToolTip": "D:\\.Net FullStack\\CodingAssessment\\Week7CodingAssessment\\Que3\\StudentWebApi\\StudentWebApi\\StudentWebApi.csproj",
+              "RelativeToolTip": "StudentWebApi\\StudentWebApi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-01T11:26:20.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "D:\\.Net FullStack\\CodingAssessment\\Week7CodingAssessment\\Que3\\StudentWebApi\\StudentWebApi\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "StudentWebApi\\Controllers\\StudentsController.cs",
+              "ToolTip": "D:\\.Net FullStack\\CodingAssessment\\Week7CodingAssessment\\Que3\\StudentWebApi\\StudentWebApi\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "StudentWebApi\\Controllers\\StudentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T11:24:06.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentDbContext.cs",
+              "DocumentMoniker": "D:\\.Net FullStack\\CodingAssessment\\Week7CodingAssessment\\Que3\\StudentWebApi\\StudentWebApi\\Models\\StudentDbContext.cs",
+              "RelativeDocumentMoniker": "StudentWebApi\\Models\\StudentDbContext.cs",
+              "ToolTip": "D:\\.Net FullStack\\CodingAssessment\\Week7CodingAssessment\\Que3\\StudentWebApi\\StudentWebApi\\Models\\StudentDbContext.cs",
+              "RelativeToolTip": "StudentWebApi\\Models\\StudentDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T11:21:36.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\.Net FullStack\\CodingAssessment\\Week7CodingAssessment\\Que3\\StudentWebApi\\StudentWebApi\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "StudentWebApi\\Models\\Student.cs",
+              "ToolTip": "D:\\.Net FullStack\\CodingAssessment\\Week7CodingAssessment\\Que3\\StudentWebApi\\StudentWebApi\\Models\\Student.cs",
+              "RelativeToolTip": "StudentWebApi\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T11:20:34.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\.Net FullStack\\CodingAssessment\\Week7CodingAssessment\\Que3\\StudentWebApi\\StudentWebApi\\appsettings.json",
+              "RelativeDocumentMoniker": "StudentWebApi\\appsettings.json",
+              "ToolTip": "D:\\.Net FullStack\\CodingAssessment\\Week7CodingAssessment\\Que3\\StudentWebApi\\StudentWebApi\\appsettings.json",
+              "RelativeToolTip": "StudentWebApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-01T11:16:28.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\.Net FullStack\\CodingAssessment\\Week7CodingAssessment\\Que3\\StudentWebApi\\StudentWebApi\\Program.cs",
+              "RelativeDocumentMoniker": "StudentWebApi\\Program.cs",
+              "ToolTip": "D:\\.Net FullStack\\CodingAssessment\\Week7CodingAssessment\\Que3\\StudentWebApi\\StudentWebApi\\Program.cs",
+              "RelativeToolTip": "StudentWebApi\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T11:15:42.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
